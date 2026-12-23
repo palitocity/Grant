@@ -1,0 +1,5 @@
+.page-photo{display:block;width:100%;height:auto;object-fit:cover;border-radius:1.5rem;box-shadow:0 18px 45px rgba(23,49,47,.16)}
+.hero-photo{aspect-ratio:3/2}.section-photo{aspect-ratio:16/8;object-position:center 42%}
+.contact-panel{background:#e4f3ef;border-radius:1rem;padding:1.25rem}.contact-panel a{display:block;color:#075b55;font-weight:700;margin:.35rem 0}
+.grant-photo{height:190px;background-image:url('../images/grant-programs.png');background-size:300% 200%;background-repeat:no-repeat}
+.grant-photo-1{background-position:0 0}.grant-photo-2{background-position:50% 0}.grant-photo-3{background-position:100% 0}.grant-photo-4{background-position:0 100%}.grant-photo-5{background-position:50% 100%}.grant-photo-6{background-position:100% 100%}

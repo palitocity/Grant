@@ -1,0 +1,1 @@
+<?php http_response_code(404);$pageTitle='Page Not Found';require_once 'includes/header.php';?><section class="section-pad text-center"><h1>We couldn’t find that page</h1><p>The link may be outdated or incorrect.</p><a class="btn btn-primary" href="<?=url()?>">Return home</a></section><?php require 'includes/footer.php';?>

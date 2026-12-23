@@ -1,0 +1,1 @@
+<?php http_response_code(403);$pageTitle='Access Denied';require 'includes/header.php';?><section class="section-pad text-center"><h1>Access denied</h1><p>You do not have permission to access this resource.</p><a href="<?=url()?>">Return home</a></section><?php require 'includes/footer.php';?>

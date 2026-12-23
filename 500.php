@@ -1,0 +1,1 @@
+<?php http_response_code(500);$pageTitle='Service Error';require 'includes/header.php';?><section class="section-pad text-center"><h1>Something went wrong</h1><p>The issue has been logged. Please try again later.</p></section><?php require 'includes/footer.php';?>

@@ -1,0 +1,1 @@
+<?php http_response_code(429);$pageTitle='Please Slow Down';require 'includes/header.php';?><section class="section-pad text-center"><h1>Please try again later</h1><p>Too many requests were received in a short time.</p></section><?php require 'includes/footer.php';?>

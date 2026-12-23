@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /storage/
+Sitemap: https://socialfedgovgrant.com/sitemap.php

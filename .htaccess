@@ -1,0 +1,19 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^admin/ - [E=ADMIN_AREA:1]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^grants/([a-z0-9-]+)/?$ grant-details.php?slug=$1 [L,QSA]
+RewriteRule ^(about|grants|winners|testimonials|apply|application-status|faq|contact|privacy-policy|terms|accessibility)/?$ $1.php [L,QSA]
+ErrorDocument 403 /403.php
+ErrorDocument 404 /404.php
+ErrorDocument 500 /500.php
+<FilesMatch "^(\.env|config\.php|database\.php|README\.md)$">
+ Require all denied
+</FilesMatch>
+<IfModule mod_expires.c>
+ ExpiresActive On
+ ExpiresByType text/css "access plus 7 days"
+ ExpiresByType application/javascript "access plus 7 days"
+ ExpiresByType image/webp "access plus 30 days"
+</IfModule>

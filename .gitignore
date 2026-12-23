@@ -1,0 +1,9 @@
+/.env
+/.env.*
+!/.env.example
+*.log
+/storage/logs/*
+/storage/identity/*
+!/storage/identity/.htaccess
+/assets/uploads/*
+!/assets/uploads/.htaccess
